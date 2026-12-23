@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE LAST WITNESS — A 3D Detective Mystery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"></div>
+<div id="crosshair">+</div>
+<div id="hud">
+  <div class="brand">THE LAST WITNESS <span>· CASE 001</span></div>
+  <div class="objective"><small>YOUR OBJECTIVE</small><strong id="objective">Explore the mansion. Find the truth.</strong></div>
+  <div class="hud-right"><span id="clue-count">EVIDENCE 0 / 6</span><button id="notebook-btn">NOTEBOOK [N]</button></div>
+</div>
+<div id="prompt" class="hidden">Press <b>E</b> to interact</div>
+<div id="start-screen" class="overlay">
+  <div class="panel intro">
+    <div class="eyebrow">A FIRST-PERSON DETECTIVE MYSTERY</div>
+    <h1>THE LAST<br><em>WITNESS</em></h1>
+    <p>A storm has trapped five people inside Blackwood Manor. Its owner is dead. Everyone has a story. Not everyone is telling the truth.</p>
+    <div class="controls"><span><b>W A S D</b> Move</span><span><b>MOUSE</b> Look</span><span><b>E</b> Interact</span><span><b>N</b> Notebook</span><span><b>ESC</b> Pause</span></div>
+    <button id="start-btn" class="primary">ENTER THE MANOR</button>
+    <small class="muted">Best experienced on desktop · Headphones recommended</small>
+  </div>
+</div>
+<div id="dialogue" class="modal hidden">
+  <div class="dialogue-card">
+    <div class="speaker-row"><div id="speaker-avatar" class="avatar">?</div><div><small id="speaker-role">SUSPECT</small><h2 id="speaker-name">Name</h2></div><button class="close" id="dialogue-close">×</button></div>
+    <p id="dialogue-text"></p>
+    <div id="dialogue-options" class="options"></div>
+    <div class="dialogue-footer"><span>Choose your questions carefully.</span><button id="leave-dialogue">END INTERVIEW</button></div>
+  </div>
+</div>
+<div id="notebook" class="modal hidden">
+  <div class="notebook-card">
+    <div class="notebook-head"><div><small>CASE FILE 001</small><h2>Investigation notebook</h2></div><button class="close" id="notebook-close">×</button></div>
+    <div class="tabs"><button class="tab active" data-tab="evidence">EVIDENCE</button><button class="tab" data-tab="suspects">SUSPECTS</button><button class="tab" data-tab="deduction">FINAL DEDUCTION</button></div>
+    <div id="notebook-content"></div>
+  </div>
+</div>
+<div id="toast" class="toast hidden"></div>
+<div id="end-screen" class="overlay hidden"><div class="panel"><div class="eyebrow">CASE CLOSED</div><h1 id="ending-title">THE TRUTH</h1><p id="ending-copy"></p><button id="restart-btn" class="primary">PLAY AGAIN</button></div></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
